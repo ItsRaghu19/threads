@@ -3,8 +3,8 @@
 ## Persona 1 – Content Creator
 
 ### Profile
-- **Name:** [Actual person's name]
-- **Age:** [Age]
+- **Name:** Rakesh
+- **Age:** 28
 - **Occupation:** Software Developer
 - **Quote:** "I want to share my thoughts and connect with people who have similar interests."
 
@@ -27,8 +27,8 @@ After work, the user opens Threads to share thoughts about technology, follow ot
 ## Persona 2 – Information Seeker
 
 ### Profile
-- **Name:** [Actual person's name]
-- **Age:** [Age]
+- **Name:** Tarun
+- **Age:** 20
 - **Occupation:** College Student
 - **Quote:** "I want to discover useful information and connect with people who share my interests."
 
